@@ -1,0 +1,103 @@
+[
+  {
+    "id": "nsp-post-matric-sc",
+    "name": "Post-Matric Scholarship for Scheduled Caste Students",
+    "short_name": "NSP Post-Matric SC Scholarship",
+    "ministry": "Ministry of Social Justice and Empowerment",
+    "category": "education",
+    "sub_category": "scholarship",
+    "beneficiary_type": ["student", "sc_st"],
+    "max_amount_inr": 13500,
+    "description": "A centrally sponsored scholarship that supports Scheduled Caste students pursuing post-matriculation or post-secondary studies in recognised institutions in India. It covers maintenance allowance, tuition fees, study tours, thesis typing/printing charges, and book allowance for differently-abled scholars.",
+    "eligibility": {
+      "caste": "Scheduled Caste",
+      "nationality": "Indian",
+      "education_level": "Class XI and above (post-matriculation)",
+      "parental_annual_income_max_inr": 250000,
+      "notes": "Student must be enrolled in a recognised institution and not be receiving any other centrally funded scholarship for the same course."
+    },
+    "required_documents": [
+      "Caste certificate (SC)",
+      "Income certificate of parents/guardian",
+      "Class X mark sheet",
+      "Latest fee receipt from institution",
+      "Aadhaar card",
+      "Bank account details (Aadhaar-seeded)",
+      "Domicile certificate"
+    ],
+    "state": "all_india",
+    "deadline": "October 31 (annual, varies by state portal)",
+    "apply_url": "https://scholarships.gov.in/",
+    "pdf_type": "draft",
+    "last_verified": "2026-05-08T00:00:00Z",
+    "embedding": null
+  },
+  {
+    "id": "pm-kisan",
+    "name": "Pradhan Mantri Kisan Samman Nidhi",
+    "short_name": "PM-KISAN",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "category": "agriculture",
+    "sub_category": "income_support",
+    "beneficiary_type": ["farmer"],
+    "max_amount_inr": 6000,
+    "description": "A central sector scheme that provides income support of Rs. 6,000 per year to all landholding farmer families across the country, payable in three equal installments of Rs. 2,000 every four months, transferred directly to beneficiaries' bank accounts.",
+    "eligibility": {
+      "beneficiary": "Landholding farmer family (husband, wife, and minor children) owning cultivable land",
+      "nationality": "Indian",
+      "exclusions": [
+        "Institutional landholders",
+        "Constitutional post holders",
+        "Serving or retired Group A/B government employees (with some exceptions)",
+        "Income-tax payers in the last assessment year",
+        "Professionals such as doctors, engineers, lawyers, CAs registered with their bodies",
+        "Pensioners drawing monthly pension of Rs. 10,000 or more (excluding Multi Tasking Staff)"
+      ]
+    },
+    "required_documents": [
+      "Aadhaar card",
+      "Land ownership records / Records of Rights",
+      "Bank account details (Aadhaar-seeded)",
+      "Citizenship certificate / proof of identity",
+      "Mobile number"
+    ],
+    "state": "all_india",
+    "deadline": "Open (rolling registration)",
+    "apply_url": "https://pmkisan.gov.in/",
+    "pdf_type": "draft",
+    "last_verified": "2026-05-08T00:00:00Z",
+    "embedding": null
+  },
+  {
+    "id": "mudra-shishu",
+    "name": "Pradhan Mantri MUDRA Yojana — Shishu",
+    "short_name": "MUDRA Yojana Shishu",
+    "ministry": "Ministry of Finance (Department of Financial Services)",
+    "category": "business",
+    "sub_category": "msme_credit",
+    "beneficiary_type": ["msme_owner", "woman_entrepreneur", "artisan"],
+    "max_amount_inr": 50000,
+    "description": "Shishu is the entry-level loan category under the Pradhan Mantri MUDRA Yojana, offering collateral-free loans up to Rs. 50,000 to non-corporate, non-farm small and micro-enterprises for income-generating activities in manufacturing, trading, services, and allied agricultural activities.",
+    "eligibility": {
+      "beneficiary": "Indian citizen running or planning to run a non-corporate, non-farm small/micro enterprise",
+      "loan_purpose": "Income-generating activity in manufacturing, trading, services, or allied agriculture",
+      "loan_amount_max_inr": 50000,
+      "collateral": "Not required",
+      "notes": "Applied through any Member Lending Institution (Scheduled Commercial Banks, RRBs, Small Finance Banks, MFIs, NBFCs)."
+    },
+    "required_documents": [
+      "Identity proof (Aadhaar / Voter ID / PAN / Driving Licence / Passport)",
+      "Address proof",
+      "Proof of business existence or business plan",
+      "Recent passport-size photographs",
+      "Quotations of machinery / items to be purchased (if applicable)",
+      "Bank account statement (last 6 months, if existing account)"
+    ],
+    "state": "all_india",
+    "deadline": "Open (rolling)",
+    "apply_url": "https://www.mudra.org.in/",
+    "pdf_type": "draft",
+    "last_verified": "2026-05-08T00:00:00Z",
+    "embedding": null
+  }
+]

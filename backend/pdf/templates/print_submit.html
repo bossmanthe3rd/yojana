@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ scheme.name }} — Print & Submit Form</title>
+  <style>
+    body { font-family: "Helvetica", "Arial", sans-serif; font-size: 11pt; }
+    h1 { font-size: 15pt; text-align: center; }
+    .form-row { display: flex; margin: 8pt 0; }
+    .form-label { flex: 0 0 35%; font-weight: bold; }
+    .form-value { flex: 1; border-bottom: 1px solid #000; min-height: 14pt; padding: 0 4pt; }
+    .signature { margin-top: 36pt; }
+  </style>
+</head>
+<body>
+  <h1>{{ scheme.name }}</h1>
+  <p style="text-align:center;">{{ scheme.ministry }}</p>
+
+  <!-- Print-and-submit form mirroring the official layout. -->
+  <!-- Each field is populated from {{ user_profile }}. -->
+
+  <div class="form-row">
+    <div class="form-label">Full name</div>
+    <div class="form-value"></div>
+  </div>
+
+  <div class="form-row">
+    <div class="form-label">Address</div>
+    <div class="form-value"></div>
+  </div>
+
+  <div class="signature">
+    <div class="form-row">
+      <div class="form-label">Signature</div>
+      <div class="form-value"></div>
+    </div>
+    <div class="form-row">
+      <div class="form-label">Date</div>
+      <div class="form-value"></div>
+    </div>
+  </div>
+</body>
+</html>

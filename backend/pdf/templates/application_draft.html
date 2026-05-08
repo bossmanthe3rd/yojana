@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ scheme.name }} — Application Draft</title>
+  <style>
+    /* WeasyPrint-friendly print styles. */
+    body { font-family: "Helvetica", "Arial", sans-serif; font-size: 11pt; line-height: 1.5; }
+    h1 { font-size: 16pt; margin-bottom: 4pt; }
+    h2 { font-size: 13pt; margin-top: 18pt; }
+    .meta { color: #555; font-size: 10pt; margin-bottom: 18pt; }
+    .field { margin: 6pt 0; }
+    .label { font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>{{ scheme.name }}</h1>
+  <div class="meta">
+    {{ scheme.ministry }} &middot; Draft generated for {{ user_profile.email }}
+  </div>
+
+  <!-- Application body — populated by drafter.draft_applications. -->
+  <h2>Applicant details</h2>
+  <!-- {{ user_profile }} fields rendered here -->
+
+  <h2>Statement of eligibility</h2>
+  <!-- {{ draft.eligibility_narrative }} rendered here -->
+
+  <h2>Reason for application</h2>
+  <!-- {{ draft.application_body }} rendered here -->
+
+  <h2>Documents enclosed</h2>
+  <!-- {{ draft.attachments }} listed here -->
+</body>
+</html>

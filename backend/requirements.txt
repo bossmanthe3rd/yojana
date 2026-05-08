@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+supabase
+python-dotenv
+httpx
+playwright
+weasyprint
+jinja2
+google-generativeai
+anthropic
+asyncio
+python-multipart
+pydantic
